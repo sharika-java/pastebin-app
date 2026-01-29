@@ -6,6 +6,7 @@ import org.springframework.boot.autoconfigure.web.WebProperties;
 import java.time.Instant;
 
 @Entity
+@Table(name = "pastes")
 public class Paste {
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)
@@ -18,7 +19,7 @@ public class Paste {
 
     private Integer maxViews;
 
-    private Integer views;
+    private Integer views = 0;
 
     public Paste() {
     }
